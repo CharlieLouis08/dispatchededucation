@@ -1,0 +1,87 @@
+.test {
+    color: #800000;
+    font-size: 130px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+body {
+    background-color: #CCCCCC;
+}
+
+form {
+    position: absolute;
+    top: 250px;
+    left: 500px;
+}
+
+.mailnewsletter {
+    margin-left: 490px;
+    font-size: 30px;
+    margin-top: -40px;
+    font-family: sans-serif;
+}
+
+.instrutext {
+    max-width: 450px;
+}
+
+.instrutext {
+    margin-left: 492px;
+    margin-top: -6px;
+}
+
+formtwo {
+    position: absolute;
+    top: 455px;
+    left: 500px;
+}
+
+formthree {
+    position: absolute;
+    top: 640px;
+    left: 500px;
+}
+
+.emailnewsletter {
+    margin-top: 90px;
+    margin-left: 490px;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+
+.instrutexttwo {
+    max-width: 450px;
+    margin-left: 492px;
+}
+
+.feedback {
+    max-width: 450px;
+    margin-left: 492px;
+    margin-top: 150px;
+}
+
+.feedbacktwo{
+    margin-top: -130px;
+    margin-left: 490px;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+
+.linksbelow{
+    margin-top: 250px;
+    margin-left: 490px;
+    font-family: sans-serif;
+    max-width: 580px;
+    font-size: 18px;
+}
+
+.insti {
+    margin-top: 1000px;
+    margin-left: 490px;
+}
+
+.revolu {
+    color: #CCCCCC;
+    margin-top: 200px;
+}
