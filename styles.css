@@ -1,8 +1,10 @@
-.test {
+@media screen and (max-width: 768px) {
+    .test {
     color: #800000;
     font-size: 130px;
     text-align: center;
     margin-top: 20px;
+
 }
 
 body {
@@ -84,4 +86,5 @@ formthree {
 .revolu {
     color: #CCCCCC;
     margin-top: 200px;
+}
 }
