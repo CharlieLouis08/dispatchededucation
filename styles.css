@@ -1,5 +1,4 @@
-@media screen and (max-width: 768px) {
-    .test {
+.test {
     color: #800000;
     font-size: 130px;
     text-align: center;
@@ -87,4 +86,41 @@ formthree {
     color: #CCCCCC;
     margin-top: 200px;
 }
+
+@media (max-width: 768px) {
+    .test {
+        font-size: 48px;
+    }
+
+    form, formtwo, formthree {
+        position: static;
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .mailnewsletter,
+    .instrutext,
+    .emailnewsletter,
+    .instrutexttwo,
+    .feedback,
+    .feedbacktwo,
+    .linksbelow,
+    .insti {
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 20px;
+        width: 90%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .insti {
+        margin-top: 40px;
+    }
+
+    .revolu {
+        margin-top: 40px;
+        text-align: center;
+    }
 }
+
