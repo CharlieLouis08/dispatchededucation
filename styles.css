@@ -95,6 +95,7 @@ form {
     form, .formtwo, .formthree {
         position: static;
         width: 90%;
+        margin: 20px auto;
     }
 
     .mailnewsletter,
