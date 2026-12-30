@@ -95,7 +95,7 @@ form {
     form, .formtwo, .formthree {
         position: static;
         width: 90%;
-        margin: 20px auto;
+        margin: 5px auto 15px auto;
     }
 
     .mailnewsletter,
@@ -103,7 +103,10 @@ form {
     .emailnewsletter,
     .instrutexttwo,
     .feedback,
-    .feedbacktwo,
+    .feedbacktwo {
+        margin-bottom: 5px;
+        margin-top: 35px;
+    }
     .linksbelow,
     .insti {
         margin-left: auto;
