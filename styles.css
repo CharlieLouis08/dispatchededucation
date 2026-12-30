@@ -32,13 +32,13 @@ form {
     margin-top: -6px;
 }
 
-formtwo {
+.formtwo {
     position: absolute;
     top: 455px;
     left: 500px;
 }
 
-formthree {
+.formthree {
     position: absolute;
     top: 640px;
     left: 500px;
@@ -92,7 +92,7 @@ formthree {
         font-size: 48px;
     }
 
-    form, formtwo, formthree {
+    form, .formtwo, .formthree {
         position: static;
         width: 90%;
         margin: 20px auto;
